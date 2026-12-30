@@ -1,74 +1,28 @@
-<h1 align="center">Hi 👋, I'm Abhinav Tiwari</h1>
-<h3 align="center">🚀 CS UnderGrad Student  | Java | AI/ML | Backend Developer</h3>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=iamabhipandat"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-device?username=iamabhipandat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-device?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="Abhinav Tiwari's code pet" />
+</picture></a>
 
-<!-- <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=YOUR_USERNAME">
-    <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
-  </a>
-</p>
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
---- -->
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="About Abhinav Tiwari: Computer Science engineering student · 4L3DWAJGKP" />
+</picture>
 
-## 🧑‍💻 About Me
+<a href="https://github.com/Iamabhipandat/Tomato_live"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=0&r=Tomato_live&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=0&r=Tomato_live&mode=dark&v=2026-11-11" width="49%" alt="Tomato_live: " /></picture></a> <a href="https://github.com/Iamabhipandat/women-Safety-Application"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=1&r=women-Safety-Application&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=1&r=women-Safety-Application&mode=dark&v=2026-11-11" width="49%" alt="women-Safety-Application: " /></picture></a>
+<a href="https://github.com/Iamabhipandat/MeetAi"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=2&r=MeetAi&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=2&r=MeetAi&mode=dark&v=2026-11-11" width="49%" alt="MeetAi: " /></picture></a> <a href="https://github.com/Iamabhipandat/ticket-booking-system"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=3&r=ticket-booking-system&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=3&r=ticket-booking-system&mode=dark&v=2026-11-11" width="49%" alt="ticket-booking-system: " /></picture></a>
 
-- 🎯 Focused on becoming a **Top Software Engineer**
-- 🔭 Currently building **Real-world Full Stack + AI Projects**
-- 🌱 Learning **DSA in Java, System Design, Spring Boot**
-- 💡 Interested in **AI, Backend Engineering & Scalable Systems**
-- ⚡ Fun fact: *I fight procrastination daily  *
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-stack?username=iamabhipandat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-stack?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="Languages: Java, JavaScript, TypeScript, Python, HTML, CSS" />
+</picture>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-log?username=iamabhipandat&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pet-log?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-## 🚀 Current Goals
+<a href="https://github.com/iamabhipandat">GitHub</a>
 
-- 💻 Solve **300+ DSA problems**
-- 🧠 Build **3 production-level projects**
-- 🌍 Get a **Remote Internship (2026)**
-- 📈 Improve problem-solving & system design
-
----
-
-## 🛠️ Tech Stack
-
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript)
-
-### 🌐 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
-### 🔧 Backend
-![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=spring)
-
-### 🗄️ Database & Tools
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
----
-
-## 📌 Featured Projects
-
-
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=i\Iamabhipandat&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Iamabhipandat&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
----
-
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://linkedin.com/in/https://www.linkedin.com/in/abhinavtiwari164/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"></a>
-  <a href="https://twitter.com/https://x.com/iamabhipandat"><img src="https://img.shields.io/badge/Twitter-black?style=for-the-badge&logo=twitter"></a>
-</p>
-
----
-
-
+<sub>Code Pet · fed by my real contributions · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=iamabhipandat">GitSkins</a></sub>
