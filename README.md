@@ -7,9 +7,9 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="About Abhinav Tiwari: Computer Science engineering student · 4L3DWAJGKP" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="About Abhinav Tiwari: Computer Science engineering student" />
 </picture>
-
+<br>
 <a href="https://github.com/Iamabhipandat/Tomato_live"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=0&r=Tomato_live&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=0&r=Tomato_live&mode=dark&v=2026-11-11" width="49%" alt="Tomato_live: " /></picture></a> <a href="https://github.com/Iamabhipandat/women-Safety-Application"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=1&r=women-Safety-Application&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=1&r=women-Safety-Application&mode=dark&v=2026-11-11" width="49%" alt="women-Safety-Application: " /></picture></a>
 <a href="https://github.com/Iamabhipandat/MeetAi"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=2&r=MeetAi&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=2&r=MeetAi&mode=dark&v=2026-11-11" width="49%" alt="MeetAi: " /></picture></a> <a href="https://github.com/Iamabhipandat/ticket-booking-system"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=3&r=ticket-booking-system&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=3&r=ticket-booking-system&mode=dark&v=2026-11-11" width="49%" alt="ticket-booking-system: " /></picture></a>
 
