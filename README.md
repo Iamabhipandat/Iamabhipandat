@@ -7,7 +7,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="About Abhinav Tiwari: Computer Science engineering student" />
+  <img src="https://www.gitskins.com/api/section/pet-about?username=iamabhipandat&mode=dark&v=2026-11-11" width="100%" alt="About Abhinav Tiwari: Backend Engineer and Software Engineer" />
 </picture>
 <br>
 <a href="https://github.com/Iamabhipandat/Tomato_live"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=0&r=Tomato_live&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=0&r=Tomato_live&mode=dark&v=2026-11-11" width="49%" alt="Tomato_live: " /></picture></a> <a href="https://github.com/Iamabhipandat/women-Safety-Application"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=1&r=women-Safety-Application&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/pet-card?username=iamabhipandat&i=1&r=women-Safety-Application&mode=dark&v=2026-11-11" width="49%" alt="women-Safety-Application: " /></picture></a>
